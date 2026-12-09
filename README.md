@@ -71,22 +71,6 @@ Busco aprimorar meus conhecimentos por meio de projetos acadêmicos, cursos e ex
 
 ---
 
-## 📊 Minhas estatísticas
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Jamile18&show_icons=true&hide_border=true&bg_color=FFF0F5&title_color=9333EA&text_color=581C87&icon_color=DB2777"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jamile18&layout=compact&hide_border=true&bg_color=FFF0F5&title_color=9333EA&text_color=581C87"/>
-
-<br><br>
-
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=Jamile18&bg_color=FFF0F5&color=9333EA&line=DB2777&point=9333EA&area=true&hide_border=true"/>
-
-</div>
-
----
-
 ## 💌 Conheça meu trabalho
 
 <div align="center">
